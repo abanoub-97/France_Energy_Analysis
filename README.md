@@ -25,27 +25,6 @@ Pourcentage de consommation d'énergie (électricité, gaz) par habitant en Fran
 Tendances et dépendance énergétique (électricité, gaz) de la France et des pays voisins </br>
 Principaux pays consommateurs d'électricité </br>
 Prévision de la consommation d'énergie (électricité, gaz) en France pour les 5 prochaines années. </br> </br>
-
-NB.: L'ensemble des slides du projet n'est pas inclus ici en raison de la limitation de la taille des fichiers.
-
-PS: Vous pouvez consulter ou télécharger mon projet récent au format .exe (189MB) aussi bien que .pdf (43.5 MB). </br>
-
-PDF => https://drive.google.com/file/d/1vr89S3_HePrkdxBDK80q8_lOVCIm-b6w/view?usp=sharing </br>
-EXE => https://drive.google.com/file/d/1kr_CWpZKungxS6YafA-OwxGY6sxvHeXi/view?usp=sharing </br>
-
-
-</br></br>
-### Repo : data-analyst-project
-
-echo "# data-analyst-project" >> README.md </br>
-
-git init </br>
-git add README.md </br>
-git commit -m "first commit" </br>
-git branch -M main </br>
-git remote add origin https://github.com/rk-ukm/data-analyst-project.git </br>
-git push -u origin main </br>
-
 …or push an existing repository from the command line </br>
 git remote add origin https://github.com/rk-ukm/data-analyst-project.git </br>
 git branch -M main </br>

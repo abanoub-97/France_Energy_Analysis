@@ -1,27 +1,43 @@
-# Data Analyst Project </br>
-#### Power BI
+# France Energy Analysis
 
-Hi!</br>
-Dans ce projet...</br>
-J'ai essayé de découvrir et de cartographier les éléments suivants :</br>
+Power BI dashboards on electricity and gas in France: production, consumption, prices, comparison with neighbouring countries and a 5-year forecast.
 
-Production (par région et par filières - nucléaire, hydroélectrique, solaire, éolienne, thermique... etc.) </br>
-Consommation (par région, département, commune, arrondissement, écart et %) par habitant </br>
-Déficit/excédent, exportations/importations </br>
-Écart entre production et consommation </br>
-Tendances de consommation </br>
-Ratios de production nationale et importations </br>
-Tendances de consommation journalières/mensuelles/annuelles et saisonnières </br> 
-Opérateurs et distribution d'énergie en France </br>
-Bornes de recharge pour véhicules électriques </br>
-Part de marché des opérateurs énergétiques </br>
-Répartition géographique de la consommation d'électricité et de gaz </br>
-Indice des prix à la consommation </br>
-Inflation énergétique </br>
-Tendances et comportements saisonniers des prix </br>
-Consommation d'électricité et de gaz par habitant des pays voisins chaque année </br>
-Demande d'électricité et de gaz par pays </br>
-Pourcentage de consommation d'énergie (électricité, gaz) par habitant en France par rapport aux pays voisins </br>
-Tendances et dépendance énergétique (électricité, gaz) de la France et des pays voisins </br>
-Principaux pays consommateurs d'électricité </br>
-Prévision de la consommation d'énergie (électricité, gaz) en France pour les 5 prochaines années. </br> </br>
+## Questions explored
+
+### Production and supply
+
+- Electricity production by region and by source (nuclear, hydro, solar, wind, thermal, ...)
+- Deficit / surplus, exports and imports, gap between production and consumption
+- National production compared with imports
+- Energy operators, market share and distribution in France
+- Charging stations for electric vehicles
+
+### Consumption
+
+- Consumption by region, department, commune and arrondissement, per inhabitant
+- Daily, monthly, yearly and seasonal trends
+- Geographic distribution of electricity and gas consumption
+
+### Prices
+
+- Consumer price index and energy inflation
+- Seasonal price patterns
+
+### France and neighbouring countries
+
+- Electricity and gas consumption per capita, by year
+- Demand by country and top electricity-consuming countries
+- Share of per-capita consumption in France compared with its neighbours
+- Energy dependence (electricity, gas) of France and its neighbours
+
+### Forecast
+
+- Electricity and gas consumption in France for the next 5 years
+
+## Tools
+
+Power BI
+
+## Repository content
+
+Screenshots of the dashboard pages (numbered .jpg and .png files). The data files and the Power BI report are not included in this repository.
